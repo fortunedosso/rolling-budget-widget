@@ -1,6 +1,9 @@
+
 # Spend Check — 30-Day Rolling Purchase Tracker
 
 A lightweight, serverless iPhone Home Screen widget and one-tap Apple Shortcut logger that tracks how many times you've made a discretionary purchase over **$50+**, **$100+**, **$500+**, and **$1,000+** in the last 30 days—without linking a bank account.
+
+<img width="1206" height="605" alt="IMG_4519" src="https://github.com/user-attachments/assets/48fb19f0-6a7b-4034-a08c-773c4c95becf" />
 
 ## The Problem It Fixed
 
